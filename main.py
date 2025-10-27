@@ -44,7 +44,7 @@ AZURE_AI_FOUNDRY_ENDPOINT = os.getenv("AZURE_AI_FOUNDRY_ENDPOINT")
 AZURE_AI_FOUNDRY_API_KEY = os.getenv("AZURE_AI_FOUNDRY_API_KEY")
 AZURE_AI_FOUNDRY_AGENT_ID = os.getenv("AZURE_AI_FOUNDRY_AGENT_ID")
 TOMTOM_API_KEY = os.getenv("TOMTOM_API_KEY")
-TOMTOM_MCP_SERVER_URL = os.getenv("TOMTOM_MCP_SERVER_URL", "https://location.mcp.tomtom.com")
+TOMTOM_MCP_SERVER_URL = os.getenv("TOMTOM_MCP_SERVER_URL", "https://api.tomtom.com/mcp/maps")
 
 # Validate required environment variables
 if not all([AZURE_AI_FOUNDRY_ENDPOINT, AZURE_AI_FOUNDRY_API_KEY]):
