@@ -76,7 +76,7 @@ tomtom_mcp_tool = McpTool(
     server_url=TOMTOM_MCP_SERVER_URL,
     server_label="TomTomLocation"
 )
-tomtom_mcp_tool.update_headers("Authorization", f"Bearer {TOMTOM_API_KEY}")
+tomtom_mcp_tool.update_headers("tomtom-api-key", {TOMTOM_API_KEY})
 
 @cl.on_app_startup
 async def app_start():
@@ -156,7 +156,7 @@ Please refresh the page and try again."""
                 role="user",
                 content=message.content
             )
-            tomtom_mcp_tool.update_headers("Authorization", f"Bearer {TOMTOM_API_KEY}")
+            tomtom_mcp_tool.update_headers("tomtom-api-key", TOMTOM_API_KEY)
             
             # Create and run the agent
             run = project_client.agents.runs.create(
